@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "themes": [
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "top": "#1B2A49",
+   "bottom": "#08101F",
+   "accent": "#7CF5C8"
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "top": "#5C2A3E",
+   "bottom": "#1A0A12",
+   "accent": "#FFB7D1",
+   "radius": 10
+  },
+  {
+   "id": "desert",
+   "name": "Desert Gold",
+   "top": "#5A3E12",
+   "bottom": "#1A1004",
+   "accent": "#FFD27A"
+  },
+  {
+   "id": "ice",
+   "name": "Ice Blue",
+   "top": "#17406B",
+   "bottom": "#06182C",
+   "accent": "#A8E6FF",
+   "glow": 0.8
+  },
+  {
+   "id": "jungle",
+   "name": "Jungle",
+   "top": "#14502A",
+   "bottom": "#04140A",
+   "accent": "#7DFF9A"
+  },
+  {
+   "id": "royal",
+   "name": "Royal Purple",
+   "top": "#3B1E6E",
+   "bottom": "#0D0620",
+   "accent": "#C9A7FF"
+  },
+  {
+   "id": "coal",
+   "name": "Coal",
+   "top": "#222326",
+   "bottom": "#0A0A0B",
+   "accent": "#E0E0E0",
+   "glow": 0.0,
+   "radius": 9
+  },
+  {
+   "id": "crimson",
+   "name": "Crimson",
+   "top": "#6B0F1F",
+   "bottom": "#1A0307",
+   "accent": "#FF6B81"
+  },
+  {
+   "id": "mint",
+   "name": "Mint",
+   "top": "#0F4D45",
+   "bottom": "#031512",
+   "accent": "#8FFFE0"
+  },
+  {
+   "id": "sunrise",
+   "name": "Sunrise",
+   "top": "#7A3412",
+   "bottom": "#240D04",
+   "accent": "#FFB066",
+   "text": "#FFF4E8"
+  }
+ ]
+}
