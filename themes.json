@@ -1,220 +1,262 @@
 {
- "version": 1,
- "themes": [
-  {
-   "id": "aurora",
-   "name": "Aurora",
-   "top": "#1B2A49",
-   "bottom": "#08101F",
-   "accent": "#7CF5C8"
-  },
-  {
-   "id": "sakura",
-   "name": "Sakura",
-   "top": "#5C2A3E",
-   "bottom": "#1A0A12",
-   "accent": "#FFB7D1",
-   "radius": 10
-  },
-  {
-   "id": "desert",
-   "name": "Desert Gold",
-   "top": "#5A3E12",
-   "bottom": "#1A1004",
-   "accent": "#FFD27A"
-  },
-  {
-   "id": "ice",
-   "name": "Ice Blue",
-   "top": "#17406B",
-   "bottom": "#06182C",
-   "accent": "#A8E6FF",
-   "glow": 0.8
-  },
-  {
-   "id": "jungle",
-   "name": "Jungle",
-   "top": "#14502A",
-   "bottom": "#04140A",
-   "accent": "#7DFF9A"
-  },
-  {
-   "id": "royal",
-   "name": "Royal Purple",
-   "top": "#3B1E6E",
-   "bottom": "#0D0620",
-   "accent": "#C9A7FF"
-  },
-  {
-   "id": "coal",
-   "name": "Coal",
-   "top": "#222326",
-   "bottom": "#0A0A0B",
-   "accent": "#E0E0E0",
-   "glow": 0.0,
-   "radius": 9
-  },
-  {
-   "id": "crimson",
-   "name": "Crimson",
-   "top": "#6B0F1F",
-   "bottom": "#1A0307",
-   "accent": "#FF6B81"
-  },
-  {
-   "id": "mint",
-   "name": "Mint",
-   "top": "#0F4D45",
-   "bottom": "#031512",
-   "accent": "#8FFFE0"
-  },
-  {
-   "id": "sunrise",
-   "name": "Sunrise",
-   "top": "#7A3412",
-   "bottom": "#240D04",
-   "accent": "#FFB066",
-   "text": "#FFF4E8"
-  },
-  {
-   "id": "bangladesh",
-   "name": "Bangladesh",
-   "top": "#0B5A45",
-   "bottom": "#03160F",
-   "accent": "#FF5468",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/bangladesh.jpg"
-  },
-  {
-   "id": "india",
-   "name": "India",
-   "top": "#6B4A12",
-   "bottom": "#0A2A08",
-   "accent": "#FF9933",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/india.jpg"
-  },
-  {
-   "id": "pakistan",
-   "name": "Pakistan",
-   "top": "#0B4A25",
-   "bottom": "#02150A",
-   "accent": "#FFFFFF",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/pakistan.jpg"
-  },
-  {
-   "id": "afghanistan",
-   "name": "Afghanistan",
-   "top": "#2A2A2A",
-   "bottom": "#050505",
-   "accent": "#D32011",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/afghanistan.jpg"
-  },
-  {
-   "id": "saudi",
-   "name": "Saudi Arabia",
-   "top": "#0A6B38",
-   "bottom": "#021A0D",
-   "accent": "#FFFFFF",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/saudi.jpg"
-  },
-  {
-   "id": "argentina",
-   "name": "Argentina",
-   "top": "#3E7FB8",
-   "bottom": "#0C2540",
-   "accent": "#F6B40E",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/argentina.jpg"
-  },
-  {
-   "id": "brazil",
-   "name": "Brazil",
-   "top": "#0C7A3A",
-   "bottom": "#031A0B",
-   "accent": "#FFDF00",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/brazil.jpg"
-  },
-  {
-   "id": "portugal",
-   "name": "Portugal",
-   "top": "#7A1010",
-   "bottom": "#1A0404",
-   "accent": "#FFE000",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/portugal.jpg"
-  },
-  {
-   "id": "spain",
-   "name": "Spain",
-   "top": "#8A1319",
-   "bottom": "#200406",
-   "accent": "#F1BF00",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/spain.jpg"
-  },
-  {
-   "id": "france",
-   "name": "France",
-   "top": "#1D3F8A",
-   "bottom": "#08122B",
-   "accent": "#EF4135",
-   "text": "#FFFFFF",
-   "glow": 0.5,
-   "keyOpacity": 0.28,
-   "radius": 8,
-   "blur": 0.1,
-   "dim": 0.35,
-   "bg": "images/france.jpg"
-  }
- ]
+  "version": 1,
+  "categories": [
+    {
+      "id": "nature",
+      "title": "প্রকৃতির রং",
+      "sub": "শান্ত ও উজ্জ্বল গ্রেডিয়েন্ট"
+    },
+    {
+      "id": "dark",
+      "title": "গাঢ় ও রাজকীয়",
+      "sub": "রাতের জন্য গাঢ় থিম"
+    },
+    {
+      "id": "asia",
+      "title": "এশিয়ার দেশ",
+      "sub": "পতাকার রঙে সাজানো"
+    },
+    {
+      "id": "world",
+      "title": "বিশ্বের দেশ",
+      "sub": "জনপ্রিয় ফুটবল দলের রং"
+    }
+  ],
+  "themes": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "top": "#1B2A49",
+      "bottom": "#08101F",
+      "accent": "#7CF5C8",
+      "cat": "nature"
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "top": "#5C2A3E",
+      "bottom": "#1A0A12",
+      "accent": "#FFB7D1",
+      "radius": 10,
+      "cat": "nature"
+    },
+    {
+      "id": "desert",
+      "name": "Desert Gold",
+      "top": "#5A3E12",
+      "bottom": "#1A1004",
+      "accent": "#FFD27A",
+      "cat": "nature"
+    },
+    {
+      "id": "ice",
+      "name": "Ice Blue",
+      "top": "#17406B",
+      "bottom": "#06182C",
+      "accent": "#A8E6FF",
+      "glow": 0.8,
+      "cat": "nature"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "top": "#14502A",
+      "bottom": "#04140A",
+      "accent": "#7DFF9A",
+      "cat": "nature"
+    },
+    {
+      "id": "royal",
+      "name": "Royal Purple",
+      "top": "#3B1E6E",
+      "bottom": "#0D0620",
+      "accent": "#C9A7FF",
+      "cat": "dark"
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "top": "#222326",
+      "bottom": "#0A0A0B",
+      "accent": "#E0E0E0",
+      "glow": 0.0,
+      "radius": 9,
+      "cat": "dark"
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "top": "#6B0F1F",
+      "bottom": "#1A0307",
+      "accent": "#FF6B81",
+      "cat": "dark"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "top": "#0F4D45",
+      "bottom": "#031512",
+      "accent": "#8FFFE0",
+      "cat": "nature"
+    },
+    {
+      "id": "sunrise",
+      "name": "Sunrise",
+      "top": "#7A3412",
+      "bottom": "#240D04",
+      "accent": "#FFB066",
+      "text": "#FFF4E8",
+      "cat": "nature"
+    },
+    {
+      "id": "bangladesh",
+      "name": "Bangladesh",
+      "top": "#0B5A45",
+      "bottom": "#03160F",
+      "accent": "#FF5468",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/bangladesh.jpg",
+      "cat": "asia"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "top": "#6B4A12",
+      "bottom": "#0A2A08",
+      "accent": "#FF9933",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/india.jpg",
+      "cat": "asia"
+    },
+    {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "top": "#0B4A25",
+      "bottom": "#02150A",
+      "accent": "#FFFFFF",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/pakistan.jpg",
+      "cat": "asia"
+    },
+    {
+      "id": "afghanistan",
+      "name": "Afghanistan",
+      "top": "#2A2A2A",
+      "bottom": "#050505",
+      "accent": "#D32011",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/afghanistan.jpg",
+      "cat": "asia"
+    },
+    {
+      "id": "saudi",
+      "name": "Saudi Arabia",
+      "top": "#0A6B38",
+      "bottom": "#021A0D",
+      "accent": "#FFFFFF",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/saudi.jpg",
+      "cat": "asia"
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "top": "#3E7FB8",
+      "bottom": "#0C2540",
+      "accent": "#F6B40E",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/argentina.jpg",
+      "cat": "world"
+    },
+    {
+      "id": "brazil",
+      "name": "Brazil",
+      "top": "#0C7A3A",
+      "bottom": "#031A0B",
+      "accent": "#FFDF00",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/brazil.jpg",
+      "cat": "world"
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal",
+      "top": "#7A1010",
+      "bottom": "#1A0404",
+      "accent": "#FFE000",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/portugal.jpg",
+      "cat": "world"
+    },
+    {
+      "id": "spain",
+      "name": "Spain",
+      "top": "#8A1319",
+      "bottom": "#200406",
+      "accent": "#F1BF00",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/spain.jpg",
+      "cat": "world"
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "top": "#1D3F8A",
+      "bottom": "#08122B",
+      "accent": "#EF4135",
+      "text": "#FFFFFF",
+      "glow": 0.5,
+      "keyOpacity": 0.28,
+      "radius": 8,
+      "blur": 0.1,
+      "dim": 0.35,
+      "bg": "images/france.jpg",
+      "cat": "world"
+    }
+  ]
 }
