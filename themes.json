@@ -500,7 +500,7 @@
     },
     {
       "id": "morocco_art",
-      "name": "মরক্কো",
+      "name": "মরক্কো (ছিটা)",
       "cat": "flag_art",
       "top": "#090C15",
       "bottom": "#040C15",
@@ -515,7 +515,7 @@
     },
     {
       "id": "france_art",
-      "name": "ফ্রান্স",
+      "name": "ফ্রান্স (ছিটা)",
       "cat": "flag_art",
       "top": "#0F161F",
       "bottom": "#060F18",
@@ -530,7 +530,7 @@
     },
     {
       "id": "argentina_art",
-      "name": "আর্জেন্টিনা",
+      "name": "আর্জেন্টিনা (ছিটা)",
       "cat": "flag_art",
       "top": "#0A1624",
       "bottom": "#050E19",
@@ -545,7 +545,7 @@
     },
     {
       "id": "brazil_art",
-      "name": "ব্রাজিল",
+      "name": "ব্রাজিল (ছিটা)",
       "cat": "flag_art",
       "top": "#0C181E",
       "bottom": "#050E18",
@@ -560,7 +560,7 @@
     },
     {
       "id": "bangladesh_art",
-      "name": "বাংলাদেশ",
+      "name": "বাংলাদেশ (ছিটা)",
       "cat": "flag_art",
       "top": "#0E160F",
       "bottom": "#0E160F",
@@ -575,7 +575,7 @@
     },
     {
       "id": "syria_art",
-      "name": "সিরিয়া",
+      "name": "সিরিয়া (ছিটা)",
       "cat": "flag_art",
       "top": "#10160F",
       "bottom": "#0E110B",
@@ -590,7 +590,7 @@
     },
     {
       "id": "norway_art",
-      "name": "নরওয়ে",
+      "name": "নরওয়ে (ছিটা)",
       "cat": "flag_art",
       "top": "#111310",
       "bottom": "#10130D",
@@ -605,7 +605,7 @@
     },
     {
       "id": "portugal_art",
-      "name": "পর্তুগাল",
+      "name": "পর্তুগাল (ছিটা)",
       "cat": "flag_art",
       "top": "#12120C",
       "bottom": "#12130D",
@@ -620,7 +620,7 @@
     },
     {
       "id": "spain_art",
-      "name": "স্পেন",
+      "name": "স্পেন (ছিটা)",
       "cat": "flag_art",
       "top": "#15100A",
       "bottom": "#14140D",
@@ -635,7 +635,7 @@
     },
     {
       "id": "saudi_art",
-      "name": "সৌদি আরব",
+      "name": "সৌদি আরব (ছিটা)",
       "cat": "flag_art",
       "top": "#12120B",
       "bottom": "#16160E",
